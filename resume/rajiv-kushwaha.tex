@@ -1,0 +1,110 @@
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage{cmap}         
+\usepackage[T1]{fontenc}  
+\usepackage[utf8]{inputenc}
+\usepackage{times}       
+\usepackage{microtype}   
+\usepackage[margin=0.5in]{geometry} 
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{bookmark}
+
+\hypersetup{
+    pdftitle={Rajiv Kushwaha - Resume},
+    pdfcreator={Rajiv Kushwaha},
+    pdfproducer={LaTeX},
+    colorlinks=true,
+    linkcolor=blue,
+    urlcolor=blue
+}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+\titleformat{\section}{\normalsize\bfseries}{}{0em}{\MakeUppercase}[\titlerule]
+\titlespacing*{\section}{0pt}{5pt}{4pt}
+
+\setlist[itemize]{
+    leftmargin=1.25em, 
+    noitemsep, 
+    topsep=1pt,
+    parsep=1pt,
+    partopsep=0pt
+}
+
+\begin{document}
+
+% ==================== HEADER ====================
+\begin{center}
+    {\LARGE \bfseries Rajiv Kushwaha} \\ \vspace{2pt}
+    \small +91-8540909963 \ | \ \href{mailto:raj25by10@gmail.com}{raj25by10@gmail.com} \ | \ \href{https://linkedin.com/in/rajiv-kushwaha}{linkedin.com/in/rajiv-kushwaha} \ | \ \href{https://github.com/rajiv-k}{github.com/rajiv-k}
+\end{center}
+
+% ==================== TECHNICAL SKILLS ====================
+\section{Technical Skills}
+\textbf{Languages:} Go, Python, Bash \\
+\textbf{Distributed Systems \& Orchestration:} Kubernetes, Docker, Nomad, Kafka, gRPC, Consul, Vault \\
+\textbf{Infrastructure:} AWS, Infrastructure-as-Code (IaC), CI/CD, Cryptographic Key Management \\
+\textbf{Practices:} Backend Systems, Microservices, Distributed Systems, Automation
+
+% ==================== PROFESSIONAL EXPERIENCE ====================
+\section{Professional Experience}
+
+\textbf{F5} \hfill Jun 2025 - Present \\
+\textbf{Senior Software Development Engineer}
+\begin{itemize}
+    \item Co-architected the orchestration and declarative state engines for AWS Orchestrated Customer Edge Sites (SMv2), enabling automated provisioning of multi-interface isolated networking layers within the F5 Distributed Cloud fabric.
+\end{itemize}
+
+\vspace{2pt}
+
+\textbf{Akamai Technologies} \hfill Dec 2020 - Jun 2025 \\
+\textbf{Senior Software Engineer II Lead} \hfill Jun 2024 - Jun 2025
+\begin{itemize}
+    \item Designed the core Access Key authentication and policy enforcement system for an enterprise-tier Linode Object Storage gateway solution, optimizing token validation with caching layers to minimize CPU overhead.
+    \item Directed technical onboarding and established engineering standards, architecture review practices, and CI/CD code-quality gates that accelerated feature delivery velocity across a cross-functional engineering team.
+\end{itemize}
+\vspace{3pt}\textbf{Senior Software Engineer II} \hfill Mar 2023 - Jun 2024
+\begin{itemize}
+    \item Engineered an automated, stateful encryption-key rotation subsystem for live Cassandra clusters, implementing dual-key consensus windows and hot-reloading configurations to eliminate data stale states and achieve zero downtime.
+    \item Authored a custom Go-based Kubernetes controller utilizing mutating admission webhooks to inject dynamic runtime configurations and secrets directly into application pods, eliminating the need for hardcoded init-containers.
+    \item Architected an asynchronous file-delivery engine supporting massive parallel transfers to stateless compute instances across multi-region cloud service provider environments.
+\end{itemize}
+\vspace{3pt}\textbf{Senior Software Engineer} \hfill Dec 2020 - Mar 2023
+\begin{itemize}
+    \item Spearheaded the design of centralized system automation pipelines using AWS SSM and engineered a concurrent metadata registration subsystem for managing inventory lifecycle tracking across thousands of virtual machine environments.
+\end{itemize}
+
+\vspace{2pt}
+
+\textbf{Cisco Systems} \hfill Aug 2018 - Dec 2020 \\
+\textbf{Software Engineer II/III}
+\begin{itemize}
+    \item Designed full-lifecycle distributed workflow automation frameworks for the global enterprise IT services catalogue, building fault-tolerant state machine processing engines to manage multi-step asynchronous order fulfillment.
+    \item Developed a modular AMQP messaging integration layer for the Cisco Actions Orchestrator; refactored legacy code paths to resolve race conditions, driving integration test coverage across the Kafka and HTTP modules above 80\%.
+\end{itemize}
+
+\vspace{2pt}
+
+\textbf{Hewlett Packard Enterprise / Micro Focus} \hfill Aug 2015 - Aug 2018 \\
+\textbf{System / Software Engineer}
+\begin{itemize}
+    \item Led the architectural migration of infrastructure inventory from Puppet models into a unified in-house Data Center Automation suite; refactored synchronous API communications into decoupled Kafka event loops, reducing job scheduling drops by \textasciitilde{}30\%.
+    \item Developed policy compilation engines mapping raw compliance guidelines (PCI, FISMA, HIPAA, SOX) into programmatic rules; authored automated stream parsing utilities using AWK to ingest benchmark definitions and eliminate manual data entry.
+\end{itemize}
+
+% ==================== PROJECTS & CONTRIBUTIONS ====================
+\section{Projects and Contributions}
+\begin{itemize}
+    \item \textbf{influxdata/telegraf:} Implemented native Unix-domain socket support for the core HTTP plugin layers (\href{https://github.com/influxdata/telegraf/pull/14103}{\#14103}), added passphrase-protected private key handling, and implemented custom ICMP packet-size controls.
+    \item \textbf{lazydocker:} Implemented structural docker-context awareness drivers (\href{https://github.com/jesseduffield/lazydocker/pull/464}{\#464}) and patched socket connection handling over remote multi-hop SSH contexts.
+\end{itemize}
+
+% ==================== EDUCATION ====================
+\section{Education}
+\textbf{B. Tech (Honors) in Electronics and Communications Engineering} \hfill May 2011 - May 2015 \\
+National Institute of Technology, Jamshedpur
+
+\end{document}
